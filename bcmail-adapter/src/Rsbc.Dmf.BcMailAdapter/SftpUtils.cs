@@ -185,6 +185,7 @@ namespace Rsbc.Interfaces
 
                         if (doc.StatusCode == StatusCodeOptions.FailedToSend)
                         {
+                            failureCount++;
                             _caseManagerClient.UpdateDocumentStatus(new PdfDocument()
                             {
                                 PdfDocumentId = doc.PdfDocumentId,
